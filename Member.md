@@ -1,1 +1,1 @@
-Welcome to the HCI wiki!
+![](https://cloud.githubusercontent.com/assets/14267313/9842021/5be62f66-5ad2-11e5-96dc-0192a07ebeb2.jpg)
