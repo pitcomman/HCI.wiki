@@ -31,20 +31,14 @@
 
 **  ผู้สูงอายุส่วนใหญ่ไม่ใช้ Smartphone  คนส่วนใหญ่ชอบใช้ App มากกว่า Web
 
+![](https://cloud.githubusercontent.com/assets/14245969/9841973/f9bdeb3a-5ad1-11e5-8962-8a516ee37355.jpg)
+
+![](https://cloud.githubusercontent.com/assets/14245969/9841980/08a27846-5ad2-11e5-9870-c3714f52baa5.jpg)
+
+![](https://cloud.githubusercontent.com/assets/14245969/9842040/92c5fe8a-5ad2-11e5-89c9-8741b760ec65.jpg)
 
 
-![](http://www.uppic.org/image-C374_55F636C2.jpg)http://www.uppic.org/image-C374_55F636C2.jpg
 
-![](http://www.uppic.org/image-D914_55F636C2.jpg)http://www.uppic.org/image-D914_55F636C2.jpg
 
-![](http://www.uppic.org/image-5644_55F636C2.jpg)http://www.uppic.org/image-5644_55F636C2.jpg
-
-![](http://www.uppic.org/image-1A1C_55F636C2.jpg)http://www.uppic.org/image-1A1C_55F636C2.jpg
-
-![](http://www.uppic.org/image-40B6_55F636C2.jpg)http://www.uppic.org/image-40B6_55F636C2.jpg
-
-![](http://www.uppic.org/image-0900_55F6426C.jpg)http://www.uppic.org/image-0900_55F6426C.jpg
-
-![](http://www.uppic.org/image-CEE3_55F6426C.jpg)http://www.uppic.org/image-CEE3_55F6426C.jpg
 
 
