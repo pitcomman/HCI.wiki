@@ -9,3 +9,10 @@
 4.ถ้ามี App ที่ช่วยให้ความสะดวกในการเดินทาง อยากให้แนะนำว่าอยากให้ App ทำอะไรได้บ้าง(App กับ Web สะดวกใช้งานอันไหนมากกว่ากัน)
 
 5.มีคำแนะนำหรือเทคนิคในการในการใช้รถเมล์อย่างไรบ้าง
+
+![](http://www.uppic.org/image-C374_55F636C2.jpg)http://www.uppic.org/image-C374_55F636C2.jpg
+
+![](http://www.uppic.org/image-D914_55F636C2.jpg)http://www.uppic.org/image-D914_55F636C2.jpg
+
+
+
