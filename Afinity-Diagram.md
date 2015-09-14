@@ -1,11 +1,2 @@
-![](http://www.uppic.org/image-92D3_55F638FC.jpg)
-http://www.uppic.org/image-92D3_55F638FC.jpg
+![](https://cloud.githubusercontent.com/assets/14245969/9842031/929058ac-5ad2-11e5-9fd7-56464822092d.jpg)
 
-![](http://www.uppic.org/image-BFA1_55F638FC.jpg)
-http://www.uppic.org/image-BFA1_55F638FC.jpg
-
-![](http://www.uppic.org/image-93B0_55F638FC.jpg)
-http://www.uppic.org/image-93B0_55F638FC.jpg
-
-![](http://www.uppic.org/image-083D_55F638FC.jpg)
-http://www.uppic.org/image-083D_55F638FC.jpg
