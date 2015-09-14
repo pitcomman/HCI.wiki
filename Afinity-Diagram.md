@@ -1,5 +1,5 @@
 ![](http://www.uppic.org/image-92D3_55F638FC.jpg)
-https://github.com/pitcomman/HCI/wiki/Afinity-Diagram
+![](http://www.uppic.org/share-92D3_55F638FC.html)
 
 ![](http://www.uppic.org/image-BFA1_55F638FC.jpg)
 http://www.uppic.org/image-BFA1_55F638FC.jpg
