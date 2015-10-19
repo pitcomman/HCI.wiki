@@ -1,1 +1,1 @@
-Welcome to the CyberBus wiki! by 
+Welcome to the EasyBus wiki! by Pinoyer.
